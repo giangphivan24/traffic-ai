@@ -1,0 +1,11 @@
+{
+  "reviewed_slots": 120,
+  "known_gt": 79,
+  "correct": 33,
+  "wrong": 0,
+  "unknown": 46,
+  "accuracy_including_unknown": 0.4177,
+  "avg_ms_per_frame": 84.83,
+  "mode": "detector",
+  "device": "mps"
+}

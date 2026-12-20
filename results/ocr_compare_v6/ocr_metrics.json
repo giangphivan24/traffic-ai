@@ -1,0 +1,28 @@
+{
+  "total_samples": 116,
+  "cpu_threads": 2,
+  "models": {
+    "PP-OCRv6_tiny_rec": {
+      "avg_ms_per_plate": 14.97,
+      "overall": {
+        "count": 116,
+        "cer": 0.4147,
+        "plate_accuracy": 0.1207
+      },
+      "one_line": {
+        "count": 25,
+        "cer": 0.255,
+        "plate_accuracy": 0.12
+      },
+      "two_line": {
+        "count": 91,
+        "cer": 0.4551,
+        "plate_accuracy": 0.1209
+      },
+      "multiframe_voting": {
+        "tracks": 29,
+        "plate_accuracy_after_voting": 0.1724
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "video": "rtsp_01.mp4",
+  "mode": "cascade",
+  "device": "mps",
+  "processed_frames": 1550,
+  "avg_vehicle_ms": 23.41,
+  "avg_plate_ms": 162.55,
+  "avg_ocr_ms": 10.95,
+  "avg_total_ms": 196.91,
+  "total_plates_found": 2682,
+  "assigned_to_vehicle": 2682,
+  "assignment_ratio": 1.0,
+  "ocr_crops_saved": 1581,
+  "confirmed_tracks": 17
+}

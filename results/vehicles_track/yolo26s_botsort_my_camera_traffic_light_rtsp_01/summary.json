@@ -1,0 +1,22 @@
+{
+  "video": "rtsp_01.mp4",
+  "vehicle_weights": "yolo26s.pt",
+  "tracker": "botsort",
+  "device": "mps",
+  "imgsz": 640,
+  "processed_frames": 1550,
+  "avg_ms_per_frame": 34.9,
+  "avg_fps": 28.65,
+  "unique_track_ids": 181,
+  "total_count_events": 40,
+  "counts_by_direction": {
+    "demo_cross_section:positive_to_negative": 29,
+    "demo_cross_section:negative_to_positive": 11
+  },
+  "counts_by_class": {
+    "motorcycle": 2,
+    "car": 24,
+    "bus": 1,
+    "truck": 13
+  }
+}

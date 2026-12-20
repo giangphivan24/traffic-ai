@@ -1,0 +1,58 @@
+{
+  "run_name": "YOLO26M_e100",
+  "epochs_config": 100,
+  "hardware_eval_gpu": "NVIDIA A100-SXM4-40GB",
+  "dataset_stats": {
+    "train": {
+      "images": 17512,
+      "labels": 17512,
+      "empty_hard_negative": 36,
+      "boxes": 18241,
+      "approx_one_line_boxes": 2117,
+      "approx_two_line_boxes": 16124
+    },
+    "val": {
+      "images": 2190,
+      "labels": 2190,
+      "empty_hard_negative": 4,
+      "boxes": 2286,
+      "approx_one_line_boxes": 262,
+      "approx_two_line_boxes": 2024
+    },
+    "test": {
+      "images": 2187,
+      "labels": 2187,
+      "empty_hard_negative": 3,
+      "boxes": 2293,
+      "approx_one_line_boxes": 265,
+      "approx_two_line_boxes": 2028
+    }
+  },
+  "val_f1_optimal_conf": 0.3934,
+  "val_at_val_conf": {
+    "conf": 0.3934,
+    "precision": 0.992994727330915,
+    "recall": 0.9921233142486344,
+    "f1": 0.9925588295263978
+  },
+  "val_mAP50": 0.9948985681246698,
+  "val_mAP50_95": 0.942511148819522,
+  "test_at_val_conf": {
+    "conf": 0.3934,
+    "precision": 0.9899899158566788,
+    "recall": 0.9920118088885658,
+    "f1": 0.990999831079011
+  },
+  "test_mAP50": 0.9949431321084864,
+  "test_mAP50_95": 0.9467950299852166,
+  "benchmark_batch1_end_to_end_fp32": {
+    "num_images": 200,
+    "end_to_end_ms_per_img": 19.61,
+    "end_to_end_fps": 51.01
+  },
+  "benchmark_batch1_end_to_end_fp16": {
+    "num_images": 200,
+    "end_to_end_ms_per_img": 19.99,
+    "end_to_end_fps": 50.03
+  }
+}

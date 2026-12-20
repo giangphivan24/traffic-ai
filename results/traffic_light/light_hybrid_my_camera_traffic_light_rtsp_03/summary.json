@@ -1,0 +1,12 @@
+{
+  "video": "rtsp_03.mp4",
+  "mode": "hybrid",
+  "device": "mps",
+  "processed_frames": 1456,
+  "avg_ms_per_frame": 23.72,
+  "signal_slot_statuses": {
+    "confirmed_or_observed": 5352,
+    "held": 271,
+    "unknown": 1657
+  }
+}

@@ -1,0 +1,9 @@
+# Cấu hình ByteTrack chuẩn cho camera cố định (Ultralytics 8.4)
+# Lưu ý: phải truyền conf=0.1 khi gọi model.track() để tầng ghép thứ 2 (0.1..0.5) hoạt động.
+tracker_type: bytetrack
+track_high_thresh: 0.5
+track_low_thresh: 0.1
+new_track_thresh: 0.6
+track_buffer: 50
+match_thresh: 0.8
+fuse_score: True

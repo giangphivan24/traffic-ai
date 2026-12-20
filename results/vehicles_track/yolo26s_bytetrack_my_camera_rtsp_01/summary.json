@@ -1,0 +1,21 @@
+{
+  "video": "rtsp_01.mp4",
+  "vehicle_weights": "yolo26s.pt",
+  "tracker": "bytetrack",
+  "device": "mps",
+  "imgsz": 640,
+  "processed_frames": 1550,
+  "avg_ms_per_frame": 20.25,
+  "avg_fps": 49.38,
+  "unique_track_ids": 66,
+  "total_count_events": 45,
+  "counts_by_direction": {
+    "street_cross_section:negative_to_positive": 19,
+    "street_cross_section:positive_to_negative": 26
+  },
+  "counts_by_class": {
+    "motorcycle": 32,
+    "car": 9,
+    "truck": 4
+  }
+}

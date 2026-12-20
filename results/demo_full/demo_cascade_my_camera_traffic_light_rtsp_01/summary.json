@@ -1,0 +1,12 @@
+{
+  "video": "rtsp_01.mp4",
+  "device": "mps",
+  "plate_mode": "cascade",
+  "tracker": "bytetrack",
+  "light_enabled": true,
+  "processed_frames": 250,
+  "avg_total_ms": 192.35,
+  "avg_fps": 5.2,
+  "total_count_events": 6,
+  "confirmed_plates": 3
+}
